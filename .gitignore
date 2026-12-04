@@ -269,3 +269,7 @@ web/.vitest-reports/
 # dify-agent-runtime
 dify-agent-runtime/bin/
 dify-agent-runtime/.integration-state
+
+# Alinhamento 2026-12-04: fora do git (fica no disco)
+*.bak-raiz-*
+*.bak-claude-*
